@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WattsConnected — Menu bar charger tracker for Mac</title>
+    <meta name="description" content="WattsConnected is a menu bar app for Mac that displays the max wattage USB-C and MagSafe chargers have negotiated with your Mac, and tracks how well each one performs over time.">
+    <link rel="icon" type="image/png" href="images/icon-64.png">
+    <link rel="apple-touch-icon" href="images/icon-512.png">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header class="site-header">
+        <div class="container site-header-row">
+            <a href="index.html" class="brand-link">
+                <img src="images/icon-64.png" alt="" class="brand-icon" width="32" height="32">
+                <h1 class="brand">WattsConnected</h1>
+            </a>
+            <a class="app-store-button app-store-button-compact" href="https://apps.apple.com/us/app/wattsconnected/id1639692859" target="_blank" rel="noopener">Download on the Mac App Store</a>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="container">
+                <h2 class="hero-title">Know exactly how much power your Mac is getting.</h2>
+                <p class="hero-subtitle">A menu bar app that shows the max wattage your charger has negotiated with your Mac — and now tracks how well each one performs over time.</p>
+            </div>
+        </section>
+
+        <section class="screenshots">
+            <div class="container">
+                <div class="carousel" data-carousel>
+                    <button type="button" class="carousel-arrow carousel-arrow-prev" aria-label="Previous screenshot" data-carousel-prev>‹</button>
+                    <div class="carousel-track" data-carousel-track>
+                        <figure class="carousel-slide">
+                            <img src="images/screenshot-hook.png" alt="Negotiated wattage shown right in the menu bar. With only one cable connected, your Mac gets the full 100W; when a second device shares the charger, it only gets some of the power." class="screenshot">
+                            <figcaption>Max negotiated wattage right in the menu bar</figcaption>
+                        </figure>
+                        <figure class="carousel-slide">
+                            <img src="images/screenshot-overview.png" alt="Overview tab showing current charge rate, battery level, time to full, and a per-charger table with average and max rates." class="screenshot">
+                            <figcaption>Overview — current status and per-charger analytics</figcaption>
+                        </figure>
+                        <figure class="carousel-slide">
+                            <img src="images/screenshot-comparison.png" alt="Comparison tab line chart showing how three different chargers perform across battery levels." class="screenshot">
+                            <figcaption>Comparison — charge rate by battery level, for every charger</figcaption>
+                        </figure>
+                        <figure class="carousel-slide">
+                            <img src="images/screenshot-history.png" alt="Charger History tab showing a timeline of every charging session with battery percentages and charger details." class="screenshot">
+                            <figcaption>Charger History — every session, tracked automatically</figcaption>
+                        </figure>
+                    </div>
+                    <button type="button" class="carousel-arrow carousel-arrow-next" aria-label="Next screenshot" data-carousel-next>›</button>
+                    <div class="carousel-dots" data-carousel-dots>
+                        <button type="button" class="carousel-dot" aria-label="Go to slide 1"></button>
+                        <button type="button" class="carousel-dot" aria-label="Go to slide 2"></button>
+                        <button type="button" class="carousel-dot" aria-label="Go to slide 3"></button>
+                        <button type="button" class="carousel-dot" aria-label="Go to slide 4"></button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="features">
+            <div class="container">
+                <h3 class="section-title">Why WattsConnected?</h3>
+                <p class="section-lede">Many modern USB-C chargers have multiple ports that dynamically change the wattage output based on the number of devices connected. WattsConnected puts the max negotiated wattage right in your menu bar so you always know whether your Mac is getting the power it needs.</p>
+
+                <div class="feature-grid">
+                    <div class="feature-card">
+                        <div class="feature-card-header">
+                            <div class="feature-icon" aria-hidden="true">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                    <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"></polygon>
+                                </svg>
+                            </div>
+                            <h4>Menu bar wattage display</h4>
+                        </div>
+                        <p>Your charger's max negotiated wattage, right in the menu bar.</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-card-header">
+                            <div class="feature-icon" aria-hidden="true">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                    <line x1="6" y1="20" x2="6" y2="12"></line>
+                                    <line x1="12" y1="20" x2="12" y2="8"></line>
+                                    <line x1="18" y1="20" x2="18" y2="14"></line>
+                                </svg>
+                            </div>
+                            <h4>Per-charger analytics</h4>
+                        </div>
+                        <p>See the average and peak charge rate for every charger you've used.</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-card-header">
+                            <div class="feature-icon" aria-hidden="true">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                    <polyline points="3 17 9 11 13 15 21 7"></polyline>
+                                    <polyline points="14 7 21 7 21 14"></polyline>
+                                </svg>
+                            </div>
+                            <h4>Comparison chart</h4>
+                        </div>
+                        <p>Visualize how each of your chargers performs across battery levels.</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-card-header">
+                            <div class="feature-icon" aria-hidden="true">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                    <circle cx="12" cy="12" r="9"></circle>
+                                    <polyline points="12 7 12 12 15 14"></polyline>
+                                </svg>
+                            </div>
+                            <h4>Charger history</h4>
+                        </div>
+                        <p>Review every charging session with time, charger, and battery details.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="compatibility">
+            <div class="container">
+                <h3 class="section-title">Compatibility</h3>
+                <p>WattsConnected only works on battery-powered Macs (MacBook Air, MacBook Pro, and MacBook Neo). It does not work on iMac, Mac mini, Mac Studio, or Mac Pro because those models don't expose adapter wattage information to the system.</p>
+            </div>
+        </section>
+
+        <section class="privacy">
+            <div class="container">
+                <h3 class="section-title">Your data stays on your Mac.</h3>
+                <p>WattsConnected collects no personal information and does not run analytics or other data collection software on your machine. All charging history is stored locally.</p>
+                <p><a href="privacy.html">Read the full privacy policy →</a></p>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container">
+            <p>© WattsConnected · Support: <a href="mailto:wattsconnectedhelp@outlook.com">wattsconnectedhelp@outlook.com</a></p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
