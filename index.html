@@ -4,10 +4,41 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>WattsConnected — Menu bar charger tracker for Mac</title>
-    <meta name="description" content="WattsConnected is a menu bar app for Mac that displays the max wattage USB-C and MagSafe chargers have negotiated with your Mac, warns you when a cable is limiting your charger's speed, flags your best and worst chargers, and tracks how well each one performs over time.">
+    <meta name="description" content="See your Mac's charging wattage right in the menu bar. WattsConnected warns you when a slow cable or weak charger is holding back your charging speed.">
+    <link rel="canonical" href="https://wattsconnected.com/">
     <link rel="icon" type="image/png" href="images/icon-64.png">
     <link rel="apple-touch-icon" href="images/icon-512.png">
     <link rel="stylesheet" href="styles.css">
+
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="WattsConnected">
+    <meta property="og:url" content="https://wattsconnected.com/">
+    <meta property="og:title" content="WattsConnected — Menu bar charger tracker for Mac">
+    <meta property="og:description" content="See your Mac's charging wattage right in the menu bar. WattsConnected warns you when a slow cable or weak charger is holding back your charging speed.">
+    <meta property="og:image" content="https://wattsconnected.com/images/screenshot-power-check.png">
+    <meta property="og:image:width" content="2560">
+    <meta property="og:image:height" content="1600">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="WattsConnected — Menu bar charger tracker for Mac">
+    <meta name="twitter:description" content="See your Mac's charging wattage right in the menu bar. WattsConnected warns you when a slow cable or weak charger is holding back your charging speed.">
+    <meta name="twitter:image" content="https://wattsconnected.com/images/screenshot-power-check.png">
+
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "SoftwareApplication",
+      "name": "WattsConnected",
+      "url": "https://wattsconnected.com/",
+      "description": "WattsConnected is a menu bar app for Mac that displays the max wattage USB-C and MagSafe chargers have negotiated with your Mac, warns you when a slow cable or an underpowered charger is holding back your charging speed, flags your best and worst chargers, and tracks how well each one performs over time.",
+      "applicationCategory": "UtilitiesApplication",
+      "operatingSystem": "macOS",
+      "offers": {
+        "@type": "Offer",
+        "price": "0.99",
+        "priceCurrency": "USD"
+      }
+    }
+    </script>
     <script async src="https://www.googletagmanager.com/gtag/js?id=G-7DECXF7Q8M"></script>
     <script>
       window.dataLayer = window.dataLayer || [];
@@ -21,7 +52,7 @@
         <div class="container site-header-row">
             <a href="index.html" class="brand-link">
                 <img src="images/icon-64.png" alt="" class="brand-icon" width="32" height="32">
-                <h1 class="brand">WattsConnected</h1>
+                <span class="brand">WattsConnected</span>
             </a>
             <a class="app-store-button app-store-button-compact" href="https://apps.apple.com/us/app/wattsconnected/id1639692859" target="_blank" rel="noopener">Download on the Mac App Store</a>
         </div>
@@ -30,8 +61,9 @@
     <main>
         <section class="hero">
             <div class="container">
-                <h2 class="hero-title">Know exactly how much power your Mac is getting.</h2>
-                <p class="hero-subtitle">A menu bar app that shows the max wattage your charger has negotiated with your Mac, warns you when it's your cable — not your charger — holding you back, tells you which charger is actually your best, and tracks how well each one performs over time.</p>
+                <h1 class="hero-title">Know exactly how much power your Mac is getting.</h1>
+                <p class="hero-subtitle">A menu bar app that shows the max wattage your charger has negotiated with your Mac. It warns you when a slow cable or an underpowered charger is holding back your charging speed, tells you which charger is actually your best, and tracks how well each one performs over time.</p>
+                <a class="app-store-button" href="https://apps.apple.com/us/app/wattsconnected/id1639692859" target="_blank" rel="noopener">Download on the Mac App Store</a>
             </div>
         </section>
 
@@ -80,10 +112,21 @@
 
         <section class="features">
             <div class="container">
-                <h3 class="section-title">Why WattsConnected?</h3>
+                <h2 class="section-title">Why WattsConnected?</h2>
                 <p class="section-lede">Many modern USB-C chargers have multiple ports that dynamically change the wattage output based on the number of devices connected — and even the right charger can be held back by the wrong cable. WattsConnected puts the max negotiated wattage right in your menu bar and tells you when a cable is the bottleneck, so you always know whether your Mac is getting the power it needs.</p>
 
                 <div class="feature-grid">
+                    <div class="feature-card">
+                        <div class="feature-card-header">
+                            <div class="feature-icon" aria-hidden="true">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                    <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"></polygon>
+                                </svg>
+                            </div>
+                            <h4>Menu bar wattage display</h4>
+                        </div>
+                        <p>Your charger's max negotiated wattage, right in the menu bar.</p>
+                    </div>
                     <div class="feature-card">
                         <div class="feature-card-header">
                             <div class="feature-icon" aria-hidden="true">
@@ -109,7 +152,7 @@
                             </div>
                             <h4>Underpowered charger alerts</h4>
                         </div>
-                        <p>If your battery is still draining even though a charger's plugged in, WattsConnected tells you the charger can't keep up with your Mac's power draw — so you know it's not a settings problem.</p>
+                        <p>If your battery is still draining even though a charger is plugged in, WattsConnected tells you the charger can't keep up with your Mac's power draw — so you know it's not a settings problem.</p>
                     </div>
                     <div class="feature-card">
                         <div class="feature-card-header">
@@ -134,17 +177,6 @@
                             <h4>Battery health at a glance</h4>
                         </div>
                         <p>Capacity, cycle count, condition, and time remaining — right in the dropdown, with a warning when your battery's aging.</p>
-                    </div>
-                    <div class="feature-card">
-                        <div class="feature-card-header">
-                            <div class="feature-icon" aria-hidden="true">
-                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                                    <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"></polygon>
-                                </svg>
-                            </div>
-                            <h4>Menu bar wattage display</h4>
-                        </div>
-                        <p>Your charger's max negotiated wattage, right in the menu bar.</p>
                     </div>
                     <div class="feature-card">
                         <div class="feature-card-header">
@@ -189,14 +221,14 @@
 
         <section class="compatibility">
             <div class="container">
-                <h3 class="section-title">Compatibility</h3>
+                <h2 class="section-title">Compatibility</h2>
                 <p>WattsConnected only works on battery-powered Macs (MacBook Air, MacBook Pro, and MacBook Neo). It does not work on iMac, Mac mini, Mac Studio, or Mac Pro because those models don't expose adapter wattage information to the system.</p>
             </div>
         </section>
 
         <section class="privacy">
             <div class="container">
-                <h3 class="section-title">Your data stays on your Mac.</h3>
+                <h2 class="section-title">Your data stays on your Mac.</h2>
                 <p>WattsConnected collects no personal information and does not run analytics or other data collection software on your machine. All charging history is stored locally.</p>
                 <p><a href="privacy.html">Read the full privacy policy →</a></p>
             </div>
