@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>WattsConnected — Menu bar charger tracker for Mac</title>
-    <meta name="description" content="WattsConnected is a menu bar app for Mac that displays the max wattage USB-C and MagSafe chargers have negotiated with your Mac, and tracks how well each one performs over time.">
+    <meta name="description" content="WattsConnected is a menu bar app for Mac that displays the max wattage USB-C and MagSafe chargers have negotiated with your Mac, warns you when a cable is limiting your charger's speed, flags your best and worst chargers, and tracks how well each one performs over time.">
     <link rel="icon" type="image/png" href="images/icon-64.png">
     <link rel="apple-touch-icon" href="images/icon-512.png">
     <link rel="stylesheet" href="styles.css">
@@ -31,7 +31,7 @@
         <section class="hero">
             <div class="container">
                 <h2 class="hero-title">Know exactly how much power your Mac is getting.</h2>
-                <p class="hero-subtitle">A menu bar app that shows the max wattage your charger has negotiated with your Mac — and now tracks how well each one performs over time.</p>
+                <p class="hero-subtitle">A menu bar app that shows the max wattage your charger has negotiated with your Mac, warns you when it's your cable — not your charger — holding you back, tells you which charger is actually your best, and tracks how well each one performs over time.</p>
             </div>
         </section>
 
@@ -41,20 +41,28 @@
                     <button type="button" class="carousel-arrow carousel-arrow-prev" aria-label="Previous screenshot" data-carousel-prev>‹</button>
                     <div class="carousel-track" data-carousel-track>
                         <figure class="carousel-slide">
-                            <img src="images/screenshot-hook.png" alt="Negotiated wattage shown right in the menu bar. With only one cable connected, your Mac gets the full 100W; when a second device shares the charger, it only gets some of the power." class="screenshot">
-                            <figcaption>Max negotiated wattage right in the menu bar</figcaption>
+                            <img src="images/screenshot-power-check.png" alt="WattsConnected shows the max wattage your charger is delivering right in the menu bar, and illustrates how power splits when two cables share a single charger." class="screenshot">
+                            <figcaption>Know your Mac's real charging wattage</figcaption>
                         </figure>
                         <figure class="carousel-slide">
-                            <img src="images/screenshot-overview.png" alt="Overview tab showing current charge rate, battery level, time to full, and a per-charger table with average and max rates." class="screenshot">
-                            <figcaption>Overview — current status and per-charger analytics</figcaption>
+                            <img src="images/screenshot-menu-bar-details.png" alt="Menu bar dropdown showing battery health, time to full, charger wattage, and power over time charts." class="screenshot">
+                            <figcaption>Charger watts, right in your menu bar</figcaption>
                         </figure>
                         <figure class="carousel-slide">
-                            <img src="images/screenshot-comparison.png" alt="Comparison tab line chart showing how three different chargers perform across battery levels." class="screenshot">
-                            <figcaption>Comparison — charge rate by battery level, for every charger</figcaption>
+                            <img src="images/screenshot-charger-and-cable-warnings.png" alt="WattsConnected warning for an underpowered charger that can't keep up with your Mac's power draw, and a separate warning for a slow USB-C cable limiting a charger's rated wattage." class="screenshot">
+                            <figcaption>Get warned about underpowered chargers and slow cables</figcaption>
                         </figure>
                         <figure class="carousel-slide">
-                            <img src="images/screenshot-history.png" alt="Charger History tab showing a timeline of every charging session with battery percentages and charger details." class="screenshot">
-                            <figcaption>Charger History — every session, tracked automatically</figcaption>
+                            <img src="images/screenshot-compare-chargers.png" alt="Comparison chart showing charge rate by battery level across multiple USB-C chargers." class="screenshot">
+                            <figcaption>Compare charger performance</figcaption>
+                        </figure>
+                        <figure class="carousel-slide">
+                            <img src="images/screenshot-charger-history.png" alt="Overview and Power Over Time tabs showing per-charger analytics and charging history." class="screenshot">
+                            <figcaption>Detailed charger history and analytics</figcaption>
+                        </figure>
+                        <figure class="carousel-slide">
+                            <img src="images/screenshot-compatibility.png" alt="WattsConnected works on battery-powered MacBooks; it isn't compatible with desktop Macs like iMac, Mac mini, Mac Studio, or Mac Pro." class="screenshot">
+                            <figcaption>Works on any battery-powered Mac</figcaption>
                         </figure>
                     </div>
                     <button type="button" class="carousel-arrow carousel-arrow-next" aria-label="Next screenshot" data-carousel-next>›</button>
@@ -63,6 +71,8 @@
                         <button type="button" class="carousel-dot" aria-label="Go to slide 2"></button>
                         <button type="button" class="carousel-dot" aria-label="Go to slide 3"></button>
                         <button type="button" class="carousel-dot" aria-label="Go to slide 4"></button>
+                        <button type="button" class="carousel-dot" aria-label="Go to slide 5"></button>
+                        <button type="button" class="carousel-dot" aria-label="Go to slide 6"></button>
                     </div>
                 </div>
             </div>
@@ -71,9 +81,60 @@
         <section class="features">
             <div class="container">
                 <h3 class="section-title">Why WattsConnected?</h3>
-                <p class="section-lede">Many modern USB-C chargers have multiple ports that dynamically change the wattage output based on the number of devices connected. WattsConnected puts the max negotiated wattage right in your menu bar so you always know whether your Mac is getting the power it needs.</p>
+                <p class="section-lede">Many modern USB-C chargers have multiple ports that dynamically change the wattage output based on the number of devices connected — and even the right charger can be held back by the wrong cable. WattsConnected puts the max negotiated wattage right in your menu bar and tells you when a cable is the bottleneck, so you always know whether your Mac is getting the power it needs.</p>
 
                 <div class="feature-grid">
+                    <div class="feature-card">
+                        <div class="feature-card-header">
+                            <div class="feature-icon" aria-hidden="true">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                    <polyline points="12.41 6.75 13 2 10.57 4.92"></polyline>
+                                    <polyline points="18.57 12.91 21 10 15.66 10"></polyline>
+                                    <polyline points="8 8 3 14 12 14 11 22 16 16"></polyline>
+                                    <line x1="1" y1="1" x2="23" y2="23"></line>
+                                </svg>
+                            </div>
+                            <h4>Slow cable detection</h4>
+                        </div>
+                        <p>Know the moment a slow or underrated USB-C cable is capping a higher-wattage charger — and exactly what to replace.</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-card-header">
+                            <div class="feature-icon" aria-hidden="true">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                    <path d="M12 2 L2 21 h20 L12 2 z"></path>
+                                    <line x1="12" y1="9" x2="12" y2="14"></line>
+                                    <line x1="12" y1="17" x2="12.01" y2="17"></line>
+                                </svg>
+                            </div>
+                            <h4>Underpowered charger alerts</h4>
+                        </div>
+                        <p>If your battery is still draining even though a charger's plugged in, WattsConnected tells you the charger can't keep up with your Mac's power draw — so you know it's not a settings problem.</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-card-header">
+                            <div class="feature-icon" aria-hidden="true">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                    <circle cx="12" cy="8" r="7"></circle>
+                                    <polyline points="8.21 13.89 7 23 12 20 17 23 15.79 13.88"></polyline>
+                                </svg>
+                            </div>
+                            <h4>Best/worst charger, at a glance</h4>
+                        </div>
+                        <p>The menu bar dropdown tells you in real time whether the charger you're using right now is your fastest — or your slowest.</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-card-header">
+                            <div class="feature-icon" aria-hidden="true">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                    <rect x="1" y="6" width="18" height="12" rx="2" ry="2"></rect>
+                                    <line x1="23" y1="13" x2="23" y2="11"></line>
+                                </svg>
+                            </div>
+                            <h4>Battery health at a glance</h4>
+                        </div>
+                        <p>Capacity, cycle count, condition, and time remaining — right in the dropdown, with a warning when your battery's aging.</p>
+                    </div>
                     <div class="feature-card">
                         <div class="feature-card-header">
                             <div class="feature-icon" aria-hidden="true">
@@ -129,6 +190,7 @@
         <section class="compatibility">
             <div class="container">
                 <h3 class="section-title">Compatibility</h3>
+                <img src="images/screenshot-compatibility.png" alt="WattsConnected works on battery-powered MacBooks; it isn't compatible with desktop Macs like iMac, Mac mini, Mac Studio, or Mac Pro." class="screenshot compatibility-image">
                 <p>WattsConnected only works on battery-powered Macs (MacBook Air, MacBook Pro, and MacBook Neo). It does not work on iMac, Mac mini, Mac Studio, or Mac Pro because those models don't expose adapter wattage information to the system.</p>
             </div>
         </section>
