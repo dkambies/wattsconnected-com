@@ -1,10 +1,10 @@
 :root {
     --accent: #0a84ff;
-    --bg: #f5f5f7;
-    --bg-card: #ffffff;
-    --text: #1d1d1f;
-    --text-muted: #6e6e73;
-    --border: #d8dee9;
+    --bg: #0b0d14;
+    --bg-card: #161a27;
+    --text: #f2f3f5;
+    --text-muted: #9aa0ae;
+    --border: rgba(255, 255, 255, 0.12);
     --radius: 12px;
 }
 
@@ -48,10 +48,10 @@ a:hover {
     top: 0;
     z-index: 100;
     padding: 14px 0;
-    background: rgba(255, 255, 255, 0.85);
+    background: rgba(11, 13, 20, 0.75);
     backdrop-filter: saturate(180%) blur(20px);
     -webkit-backdrop-filter: saturate(180%) blur(20px);
-    border-bottom: 1px solid rgba(216, 222, 233, 0.6);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.08);
 }
 
 .site-header-row {
@@ -124,7 +124,7 @@ a:hover {
 .app-store-button {
     display: inline-block;
     padding: 14px 28px;
-    background: var(--text);
+    background: var(--accent);
     color: #fff;
     border-radius: 999px;
     font-weight: 600;
@@ -135,7 +135,7 @@ a:hover {
 }
 
 .app-store-button:hover {
-    background: #000;
+    background: #3ba0ff;
     text-decoration: none;
     transform: translateY(-1px);
 }
@@ -197,7 +197,7 @@ section {
     width: 32px;
     height: 32px;
     border-radius: 8px;
-    background: rgba(10, 132, 255, 0.1);
+    background: rgba(10, 132, 255, 0.18);
     color: var(--accent);
     display: flex;
     align-items: center;
@@ -298,7 +298,7 @@ section {
     border-radius: 50%;
     border: 1px solid rgba(255, 255, 255, 0.15);
     background: rgba(255, 255, 255, 0.95);
-    color: var(--text);
+    color: #1d1d1f;
     font-size: 28px;
     line-height: 1;
     cursor: pointer;
