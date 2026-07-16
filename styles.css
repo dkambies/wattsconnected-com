@@ -234,9 +234,7 @@ section {
 }
 
 
-/* Screenshots section — dark surface to match the dark-mode app screenshots */
 .screenshots {
-    background: linear-gradient(160deg, #0b0f24 0%, #1b2456 100%);
     padding: 44px 0 56px;
     margin-top: 8px;
 }
