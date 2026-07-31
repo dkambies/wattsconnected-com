@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>USB-C Power Delivery Explained: Wattage & Cables — WattsConnected</title>
+    <meta name="description" content="What USB-C Power Delivery actually means, how wattage negotiation works, and how to tell if your charger and cable can supply what your Mac needs.">
+    <link rel="canonical" href="https://wattsconnected.com/usb-c-power-delivery-explained.html">
+    <link rel="icon" type="image/png" href="images/icon-64.png">
+    <link rel="apple-touch-icon" href="images/icon-512.png">
+    <link rel="stylesheet" href="styles.css">
+
+    <meta property="og:type" content="article">
+    <meta property="og:site_name" content="WattsConnected">
+    <meta property="og:url" content="https://wattsconnected.com/usb-c-power-delivery-explained.html">
+    <meta property="og:title" content="USB-C Power Delivery Explained: Wattage & Cables">
+    <meta property="og:description" content="What USB-C Power Delivery actually means, how wattage negotiation works, and how to tell if your charger and cable can supply what your Mac needs.">
+    <meta property="og:image" content="https://wattsconnected.com/images/screenshot-power-check.png">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="USB-C Power Delivery Explained: Wattage & Cables">
+    <meta name="twitter:description" content="What USB-C Power Delivery actually means, how wattage negotiation works, and how to tell if your charger and cable can supply what your Mac needs.">
+    <meta name="twitter:image" content="https://wattsconnected.com/images/screenshot-power-check.png">
+
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "TechArticle",
+          "@id": "https://wattsconnected.com/usb-c-power-delivery-explained.html#article",
+          "headline": "USB-C Power Delivery Explained",
+          "description": "What USB-C Power Delivery actually means, how wattage negotiation works, and how to tell if your charger and cable can supply what your Mac needs.",
+          "url": "https://wattsconnected.com/usb-c-power-delivery-explained.html",
+          "datePublished": "2026-07-31",
+          "dateModified": "2026-07-31",
+          "isPartOf": { "@id": "https://wattsconnected.com/#website" },
+          "publisher": { "@id": "https://wattsconnected.com/#organization" },
+          "author": { "@id": "https://wattsconnected.com/#organization" }
+        },
+        {
+          "@type": "FAQPage",
+          "@id": "https://wattsconnected.com/usb-c-power-delivery-explained.html#faq",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "Does a higher-wattage charger charge my Mac faster?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Only up to the wattage your Mac is actually able to draw. USB-C Power Delivery negotiates the wattage between your Mac and the charger, so your Mac requests what it needs rather than accepting everything a charger can supply. A 140W charger won't charge a MacBook Air any faster than a 70W charger, but it will help a 16-inch MacBook Pro reach full charging speed under heavy use."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Can I use a 100W charger on a MacBook Air that came with a 30W charger?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes. USB-C Power Delivery chargers are backward compatible — your Mac will only draw the wattage it needs, so a higher-wattage charger is always safe to use. It won't charge a MacBook Air any faster than its own charger, since the Mac itself caps the request."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Can I use a 30W charger on a Mac that came with a 100W charger?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes, it's safe, but it will charge more slowly and may not keep up at all if you're using the Mac heavily while the battery is low — the charger simply can't supply as much as the Mac would otherwise draw. It's fine for topping up overnight or light use, but it's not a substitute for the original charger's wattage during demanding work."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Is it bad to use a non-Apple USB-C charger with a Mac?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "No, as long as the charger is USB-C Power Delivery compliant and rated for enough wattage. The negotiation protocol is a USB standard, not an Apple-specific one, so third-party PD chargers work the same way Apple's do — the difference shows up only if the charger or its cable can't supply the wattage your Mac is asking for."
+              }
+            }
+          ]
+        }
+      ]
+    }
+    </script>
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-7DECXF7Q8M"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-7DECXF7Q8M');
+    </script>
+</head>
+<body>
+    <header class="site-header">
+        <div class="container site-header-row">
+            <a href="index.html" class="brand-link">
+                <img src="images/icon-64.png" alt="" class="brand-icon" width="32" height="32">
+                <span class="brand">WattsConnected</span>
+            </a>
+            <nav class="site-nav" id="site-nav" aria-label="Site">
+                <a href="index.html#features">Features</a>
+                <a href="index.html#compatibility">Compatibility</a>
+                <a href="index.html#privacy">Privacy</a>
+                <a href="charging-101.html">Guides</a>
+                <a href="charging-insights.html">Insights</a>
+            </nav>
+            <div class="site-header-actions">
+                <button type="button" class="nav-toggle" data-nav-toggle aria-expanded="false" aria-controls="site-nav">
+                    <span class="nav-toggle-bar"></span>
+                    <span class="nav-toggle-bar"></span>
+                    <span class="nav-toggle-bar"></span>
+                    <span class="sr-only">Menu</span>
+                </button>
+                <a class="app-store-button app-store-button-compact" href="https://apps.apple.com/us/app/wattsconnected/id1639692859" target="_blank" rel="noopener" aria-label="Download on the Mac App Store">
+                    <svg class="app-store-button-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <path d="M12 3v12"></path>
+                        <path d="M7 10l5 5 5-5"></path>
+                        <path d="M5 21h14"></path>
+                    </svg>
+                    <span class="app-store-button-label">Download</span>
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section class="policy">
+            <div class="container">
+                <h1 class="page-title">USB-C Power Delivery Explained</h1>
+                <p class="policy-meta">Part of <a href="charging-101.html">Mac Charging 101</a> · Updated July 31, 2026</p>
+
+                <p>USB-C Power Delivery (USB-C PD) is the protocol your Mac and charger use to negotiate how much wattage to send over the cable — up to whatever maximum both the charger and cable support. Your Mac requests only what it needs at any given moment, so a higher-wattage charger never forces extra power in, but a charger or cable that tops out lower than what your Mac is asking for will hold back charging speed.</p>
+
+                <h2>How the negotiation actually works</h2>
+                <p>When you plug in, your Mac and the charger use the cable's data pins to exchange a list of wattage/voltage combinations each side supports, then agree on the highest one both can handle. This isn't a one-time handshake — the negotiated wattage can change while you're plugged in, dropping as the battery approaches full, or rising again if you start a demanding task like a video export while the battery is low.</p>
+
+                <h2>What wattage does your Mac actually need?</h2>
+                <p>Apple ships different chargers with different Mac models because the power draw varies:</p>
+                <ul>
+                    <li><strong>MacBook Air</strong> — typically ships with a 30W–70W charger, depending on model and configuration.</li>
+                    <li><strong>13/14-inch MacBook Pro</strong> — typically 67W–96W.</li>
+                    <li><strong>16-inch MacBook Pro</strong> — typically 96W–140W, especially for higher-end chip configurations.</li>
+                </ul>
+                <p>As a rule of thumb, matching or exceeding your Mac's original charger wattage guarantees full-speed charging, including while the Mac is under heavy load. A lower-wattage charger will still charge the Mac — just more slowly, and it may lose the race against battery drain if you're running something demanding while plugged in.</p>
+
+                <h2>Why the cable matters as much as the charger</h2>
+                <p>Power Delivery wattage is capped by whichever is lower: the charger's maximum, or the cable's rating. A 140W charger connected with a cable only rated for 60W will negotiate down to 60W — with no error or warning from macOS. See <a href="why-is-my-mac-charging-slowly.html">Why Is My Mac Charging Slowly?</a> for how to tell whether a cable is the bottleneck.</p>
+
+                <h2>Common Power Delivery myths</h2>
+                <ul>
+                    <li><strong>"A higher-wattage charger will overcharge or damage the battery."</strong> False — the Mac controls the negotiation and only ever draws what it needs.</li>
+                    <li><strong>"Any USB-C charger works with any Mac."</strong> True for charging at all, since Power Delivery is a USB standard, not an Apple-specific one — but charging speed depends entirely on the charger and cable's actual wattage rating.</li>
+                    <li><strong>"Third-party chargers are inherently worse."</strong> A properly PD-compliant third-party charger rated for sufficient wattage performs the same as Apple's own. Quality varies by manufacturer, not by being non-Apple.</li>
+                </ul>
+
+                <h2>How to check what wattage your Mac is negotiating right now</h2>
+                <ol>
+                    <li>Open <strong>System Information</strong> (hold Option and click the Apple menu → System Information).</li>
+                    <li>Select <strong>Power</strong> in the sidebar.</li>
+                    <li>Look at <strong>AC Charger Information</strong> for the negotiated wattage.</li>
+                </ol>
+                <p>WattsConnected shows this same number live in the menu bar, so you don't need to open System Information every time you plug in — and it flags the moment a charger or cable is negotiating less than your Mac is capable of using.</p>
+                <p><a class="app-store-button app-store-button-compact" href="https://apps.apple.com/us/app/wattsconnected/id1639692859" target="_blank" rel="noopener">Download WattsConnected</a></p>
+
+                <h2>Frequently asked questions</h2>
+                <h3>Does a higher-wattage charger charge my Mac faster?</h3>
+                <p>Only up to the wattage your Mac is actually able to draw. USB-C Power Delivery negotiates the wattage between your Mac and the charger, so your Mac requests what it needs rather than accepting everything a charger can supply. A 140W charger won't charge a MacBook Air any faster than a 70W charger, but it will help a 16-inch MacBook Pro reach full charging speed under heavy use.</p>
+
+                <h3>Can I use a 100W charger on a MacBook Air that came with a 30W charger?</h3>
+                <p>Yes. USB-C Power Delivery chargers are backward compatible — your Mac will only draw the wattage it needs, so a higher-wattage charger is always safe to use. It won't charge a MacBook Air any faster than its own charger, since the Mac itself caps the request.</p>
+
+                <h3>Can I use a 30W charger on a Mac that came with a 100W charger?</h3>
+                <p>Yes, it's safe, but it will charge more slowly and may not keep up at all if you're using the Mac heavily while the battery is low — the charger simply can't supply as much as the Mac would otherwise draw. It's fine for topping up overnight or light use, but it's not a substitute for the original charger's wattage during demanding work.</p>
+
+                <h3>Is it bad to use a non-Apple USB-C charger with a Mac?</h3>
+                <p>No, as long as the charger is USB-C Power Delivery compliant and rated for enough wattage. The negotiation protocol is a USB standard, not an Apple-specific one, so third-party PD chargers work the same way Apple's do — the difference shows up only if the charger or its cable can't supply the wattage your Mac is asking for.</p>
+
+                <p class="back-link"><a href="charging-101.html">← Back to Mac Charging 101</a></p>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container">
+            <p><a href="charging-101.html">Mac Charging 101</a> · <a href="charging-insights.html">Charging Insights</a> · <a href="privacy.html">Privacy Policy</a></p>
+            <p>© WattsConnected · Support: <a href="mailto:wattsconnectedhelp@outlook.com">wattsconnectedhelp@outlook.com</a></p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

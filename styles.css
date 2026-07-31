@@ -145,6 +145,26 @@ a:hover {
     font-size: 15px;
 }
 
+.site-header-actions {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+/* Header download button: icon + label, collapses to icon-only on very narrow screens. */
+.site-header-actions .app-store-button-compact {
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+}
+
+.site-header-actions .app-store-button-icon {
+    display: none;
+    width: 16px;
+    height: 16px;
+    flex-shrink: 0;
+}
+
 .site-nav {
     display: flex;
     align-items: center;
@@ -157,14 +177,73 @@ a:hover {
     color: var(--text-muted);
 }
 
-.site-nav a:hover {
+.site-nav a:hover,
+.site-nav a[aria-current="page"] {
     color: var(--text);
     text-decoration: none;
 }
 
+.nav-toggle {
+    display: none;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 4px;
+    width: 36px;
+    height: 36px;
+    padding: 0;
+    background: transparent;
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.nav-toggle-bar {
+    display: block;
+    width: 16px;
+    height: 2px;
+    background: var(--text);
+    border-radius: 1px;
+}
+
+.sr-only {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    margin: -1px;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    white-space: nowrap;
+    border: 0;
+}
+
 @media (max-width: 700px) {
+    .nav-toggle {
+        display: flex;
+    }
+
     .site-nav {
         display: none;
+        position: absolute;
+        top: calc(100% + 1px);
+        left: 0;
+        right: 0;
+        flex-direction: column;
+        align-items: stretch;
+        gap: 0;
+        padding: 8px 0;
+        background: var(--bg-card);
+        border-bottom: 1px solid var(--border);
+        box-shadow: 0 12px 24px rgba(0, 0, 0, 0.3);
+    }
+
+    .site-nav.is-open {
+        display: flex;
+    }
+
+    .site-nav a {
+        padding: 12px 24px;
     }
 }
 
@@ -174,6 +253,36 @@ a:hover {
         font-size: 13px;
     }
     .brand { font-size: 18px; }
+}
+
+/* Below this width, brand text + nav toggle + full button label no longer fit
+   on one line. Collapse the header download button to an icon-only square,
+   matching the nav toggle's footprint. Full label stays for screen readers
+   via the anchor's aria-label. */
+@media (max-width: 420px) {
+    .site-header-actions .app-store-button-icon {
+        display: inline-flex;
+    }
+
+    .site-header-actions .app-store-button-compact {
+        width: 36px;
+        height: 36px;
+        padding: 0;
+        justify-content: center;
+        border-radius: 8px;
+    }
+
+    .site-header-actions .app-store-button-compact .app-store-button-label {
+        position: absolute;
+        width: 1px;
+        height: 1px;
+        padding: 0;
+        margin: -1px;
+        overflow: hidden;
+        clip: rect(0, 0, 0, 0);
+        white-space: nowrap;
+        border: 0;
+    }
 }
 
 /* Sections */
@@ -422,6 +531,25 @@ section {
 
 .back-link {
     margin-top: 48px;
+}
+
+.article-figure {
+    margin: 24px 0;
+}
+
+.article-figure img {
+    display: block;
+    width: 100%;
+    height: auto;
+    border-radius: var(--radius);
+    border: 1px solid var(--border);
+}
+
+.article-figure figcaption {
+    margin-top: 10px;
+    color: var(--text-muted);
+    font-size: 14px;
+    text-align: center;
 }
 
 /* Footer */

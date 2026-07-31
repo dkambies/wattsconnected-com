@@ -33,7 +33,29 @@
                 <img src="images/icon-64.png" alt="" class="brand-icon" width="32" height="32">
                 <span class="brand">WattsConnected</span>
             </a>
-            <a class="app-store-button app-store-button-compact" href="https://apps.apple.com/us/app/wattsconnected/id1639692859" target="_blank" rel="noopener">Download on the Mac App Store</a>
+            <nav class="site-nav" id="site-nav" aria-label="Site">
+                <a href="index.html#features">Features</a>
+                <a href="index.html#compatibility">Compatibility</a>
+                <a href="index.html#privacy">Privacy</a>
+                <a href="charging-101.html">Guides</a>
+                <a href="charging-insights.html">Insights</a>
+            </nav>
+            <div class="site-header-actions">
+                <button type="button" class="nav-toggle" data-nav-toggle aria-expanded="false" aria-controls="site-nav">
+                    <span class="nav-toggle-bar"></span>
+                    <span class="nav-toggle-bar"></span>
+                    <span class="nav-toggle-bar"></span>
+                    <span class="sr-only">Menu</span>
+                </button>
+                <a class="app-store-button app-store-button-compact" href="https://apps.apple.com/us/app/wattsconnected/id1639692859" target="_blank" rel="noopener" aria-label="Download on the Mac App Store">
+                    <svg class="app-store-button-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <path d="M12 3v12"></path>
+                        <path d="M7 10l5 5 5-5"></path>
+                        <path d="M5 21h14"></path>
+                    </svg>
+                    <span class="app-store-button-label">Download</span>
+                </a>
+            </div>
         </div>
     </header>
 
@@ -79,8 +101,11 @@
 
     <footer class="site-footer">
         <div class="container">
+            <p><a href="charging-101.html">Mac Charging 101</a> · <a href="charging-insights.html">Charging Insights</a></p>
             <p>© WattsConnected · Support: <a href="mailto:wattsconnectedhelp@outlook.com">wattsconnectedhelp@outlook.com</a></p>
         </div>
     </footer>
+
+    <script src="script.js"></script>
 </body>
 </html>
