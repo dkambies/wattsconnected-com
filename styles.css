@@ -520,6 +520,13 @@ section {
     font-weight: 600;
 }
 
+.policy h3 {
+    margin: 24px 0 8px;
+    font-size: 17px;
+    font-weight: 600;
+    color: var(--text-muted);
+}
+
 .policy ul {
     margin: 8px 0 16px 20px;
     padding: 0;
@@ -531,6 +538,69 @@ section {
 
 .back-link {
     margin-top: 48px;
+}
+
+.answer-box {
+    margin: 20px 0 32px;
+    padding: 20px 24px;
+    background: var(--bg-card);
+    border: 1px solid var(--border);
+    border-left: 4px solid var(--accent);
+    border-radius: var(--radius);
+}
+
+.answer-box p {
+    margin: 0;
+}
+
+.answer-box p + p {
+    margin-top: 10px;
+}
+
+.decision-tree {
+    margin: 16px 0 24px;
+    padding: 0;
+    list-style: none;
+}
+
+.decision-tree > li {
+    margin: 0 0 14px;
+    padding: 14px 18px;
+    background: var(--bg-card);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+}
+
+.decision-tree strong {
+    color: var(--text);
+}
+
+.decision-tree .outcome {
+    display: inline-block;
+    margin-top: 6px;
+    font-size: 14px;
+    color: var(--text-muted);
+}
+
+.policy table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 16px 0 24px;
+    font-size: 15px;
+}
+
+.policy th, .policy td {
+    text-align: left;
+    padding: 10px 12px;
+    border-bottom: 1px solid var(--border);
+}
+
+.policy th {
+    color: var(--text-muted);
+    font-weight: 600;
+    font-size: 13px;
+    text-transform: uppercase;
+    letter-spacing: 0.03em;
 }
 
 .article-figure {

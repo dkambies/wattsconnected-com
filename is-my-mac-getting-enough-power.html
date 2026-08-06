@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Is My Mac Getting Enough Power From My Charger? — WattsConnected</title>
+    <meta name="description" content="A step-by-step decision tree to check if your charger and cable are actually giving your Mac enough power — plus a wattage table by MacBook model.">
+    <link rel="canonical" href="https://wattsconnected.com/is-my-mac-getting-enough-power.html">
+    <link rel="icon" type="image/png" href="images/icon-64.png">
+    <link rel="apple-touch-icon" href="images/icon-512.png">
+    <link rel="stylesheet" href="styles.css">
+
+    <meta property="og:type" content="article">
+    <meta property="og:site_name" content="WattsConnected">
+    <meta property="og:url" content="https://wattsconnected.com/is-my-mac-getting-enough-power.html">
+    <meta property="og:title" content="Is My Mac Getting Enough Power From My Charger?">
+    <meta property="og:description" content="A step-by-step decision tree to check if your charger and cable are actually giving your Mac enough power — plus a wattage table by MacBook model.">
+    <meta property="og:image" content="https://wattsconnected.com/images/screenshot-charger-and-cable-warnings.png">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Is My Mac Getting Enough Power From My Charger?">
+    <meta name="twitter:description" content="A step-by-step decision tree to check if your charger and cable are actually giving your Mac enough power — plus a wattage table by MacBook model.">
+    <meta name="twitter:image" content="https://wattsconnected.com/images/screenshot-charger-and-cable-warnings.png">
+
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "TechArticle",
+          "@id": "https://wattsconnected.com/is-my-mac-getting-enough-power.html#article",
+          "headline": "Is My Mac Getting Enough Power From My Charger?",
+          "description": "A step-by-step decision tree to check if your charger and cable are actually giving your Mac enough power — plus a wattage table by MacBook model.",
+          "url": "https://wattsconnected.com/is-my-mac-getting-enough-power.html",
+          "datePublished": "2026-08-06",
+          "dateModified": "2026-08-06",
+          "isPartOf": { "@id": "https://wattsconnected.com/#website" },
+          "publisher": { "@id": "https://wattsconnected.com/#organization" },
+          "author": { "@id": "https://wattsconnected.com/#organization" }
+        },
+        {
+          "@type": "HowTo",
+          "@id": "https://wattsconnected.com/is-my-mac-getting-enough-power.html#howto",
+          "name": "How to check if your Mac is getting enough power from your charger",
+          "description": "Four checks to confirm whether your charger and cable are supplying enough power for your MacBook.",
+          "step": [
+            {
+              "@type": "HowToStep",
+              "name": "Identify your Mac model and its required wattage",
+              "text": "Find your MacBook model under the Apple menu → About This Mac, then check the included-adapter and fast-charge wattage for that model."
+            },
+            {
+              "@type": "HowToStep",
+              "name": "Confirm your charger's rated output",
+              "text": "Check the wattage printed on the charger's housing or look it up by model number."
+            },
+            {
+              "@type": "HowToStep",
+              "name": "Verify your cable's power rating",
+              "text": "A charger can only deliver what the cable is rated to carry — confirm the cable is rated at or above the charger's wattage."
+            },
+            {
+              "@type": "HowToStep",
+              "name": "Check macOS charging indicators",
+              "text": "Open System Information → Power to see the wattage your Mac is currently negotiating, and watch for a 'Not Charging' or slow-drain state under load."
+            }
+          ]
+        },
+        {
+          "@type": "FAQPage",
+          "@id": "https://wattsconnected.com/is-my-mac-getting-enough-power.html#faq",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "Is my Mac getting enough power from my charger?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Your Mac is getting enough power if the charger and cable can supply what your current workload needs and System Information > Power shows a stable or climbing wattage. At idle or light use, that's often well below your model's included adapter wattage — the wattage table by model reflects Apple's included and fast-charge adapters, not a hard floor below which charging stops. If your Mac loses charge while under heavy use, the charger is undersized for that workload."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "What happens if my charger is underpowered for my Mac?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "An underpowered charger will still charge your Mac at idle or light use, but the battery percentage can hold steady or drop during heavy workloads like video export or compiling, because the Mac is drawing more power than the charger and cable can supply."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Does a higher-wattage charger charge my Mac faster if my cable is low-rated?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "No. The cable caps the connection at its own rating regardless of the charger's output. A 140W charger paired with a 60W-rated cable will negotiate at 60W or lower, not 140W."
+              }
+            }
+          ]
+        }
+      ]
+    }
+    </script>
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-7DECXF7Q8M"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-7DECXF7Q8M');
+    </script>
+</head>
+<body>
+    <header class="site-header">
+        <div class="container site-header-row">
+            <a href="index.html" class="brand-link">
+                <img src="images/icon-64.png" alt="" class="brand-icon" width="32" height="32">
+                <span class="brand">WattsConnected</span>
+            </a>
+            <nav class="site-nav" id="site-nav" aria-label="Site">
+                <a href="index.html#features">Features</a>
+                <a href="index.html#compatibility">Compatibility</a>
+                <a href="index.html#privacy">Privacy</a>
+                <a href="charging-101.html">Guides</a>
+                <a href="charging-insights.html">Insights</a>
+            </nav>
+            <div class="site-header-actions">
+                <button type="button" class="nav-toggle" data-nav-toggle aria-expanded="false" aria-controls="site-nav">
+                    <span class="nav-toggle-bar"></span>
+                    <span class="nav-toggle-bar"></span>
+                    <span class="nav-toggle-bar"></span>
+                    <span class="sr-only">Menu</span>
+                </button>
+                <a class="app-store-button app-store-button-compact" href="https://apps.apple.com/us/app/wattsconnected/id1639692859" target="_blank" rel="noopener" aria-label="Download on the Mac App Store">
+                    <svg class="app-store-button-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <path d="M12 3v12"></path>
+                        <path d="M7 10l5 5 5-5"></path>
+                        <path d="M5 21h14"></path>
+                    </svg>
+                    <span class="app-store-button-label">Download</span>
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section class="policy">
+            <div class="container">
+                <h1 class="page-title">Is My Mac Getting Enough Power From My Charger?</h1>
+                <p class="policy-meta">Part of <a href="charging-101.html">Mac Charging 101</a> · Updated August 6, 2026</p>
+
+                <div class="answer-box">
+                    <p><strong>Answer in 30 seconds:</strong> Your Mac is getting enough power if your charger and cable can supply what your current workload draws — at idle or light use, that's often well below your model's included adapter wattage, so a lower-rated charger can still work fine. Check System Information &gt; Power for a stable or climbing wattage with no "Not Charging" state.</p>
+                    <p>If your battery holds steady or drops while you're running heavy tasks — video export, compiling, gaming — even though a charger is plugged in, the charger and cable together aren't supplying enough power for what your Mac is doing at that moment.</p>
+                </div>
+
+                <p>Charger and cable specs don't tell the whole story on their own — a high-wattage charger paired with a low-rated cable behaves like a low-wattage charger, and a charger that's fine at idle can fall short under real load. Work through the four checks below in order to find out where you actually stand.</p>
+
+                <h2>The decision tree</h2>
+                <ol class="decision-tree">
+                    <li>
+                        <strong>1. What's your Mac model's charging wattage?</strong>
+                        <p>Check the Apple menu → About This Mac for your exact model, then compare it against the current models in the table below. That's the wattage Apple bundles for full-speed charging — it's not a hard floor. A MacBook Air draws very little power at idle or during light use, so a lower-wattage charger (even a 20W USB-C adapter) will often keep it charged just fine. The gap only shows up under sustained heavy load, where the Mac draws more than a smaller charger can supply.</p>
+                        <span class="outcome">→ Charger well below the table wattage for your model, and you're seeing charge loss under heavy use? Skip to "Not enough power."</span>
+                    </li>
+                    <li>
+                        <strong>2. Is your charger rated at or above that wattage?</strong>
+                        <p>The wattage is printed on the charger body (e.g. "61W", "96W", "140W"). If you're not sure which charger you own, WattsConnected reads it directly from what your Mac has negotiated.</p>
+                        <span class="outcome">→ Charger wattage is at or above the table value for your model? Continue to the cable check. (A lower-wattage charger can still work fine for idle and light use — see "The three outcomes" below.)</span>
+                    </li>
+                    <li>
+                        <strong>3. Is your cable rated to carry that wattage?</strong>
+                        <p>USB-C cables cap the connection at their own rating regardless of what the charger can output. Thin charge-only cables are often limited to 60W even when plugged into a 96W or 140W charger.</p>
+                        <span class="outcome">→ Cable rated below the charger? That's your bottleneck — the fix is a higher-rated cable, not a new charger.</span>
+                    </li>
+                    <li>
+                        <strong>4. What does macOS actually show under load?</strong>
+                        <p>Open System Information → Power and look at the negotiated wattage while running a demanding task. If it's close to your charger's rating and the battery climbs (or holds near 100%), you're covered. If it's noticeably lower, or the battery drains under load, something upstream — charger, cable, or a shared multi-port charger — is limiting you.</p>
+                        <span class="outcome">→ Negotiated wattage matches expectations and the battery isn't draining under load: you have enough power. Otherwise: borderline or not enough — see below.</span>
+                    </li>
+                </ol>
+
+                <h2>The three outcomes</h2>
+                <p><strong>Enough power:</strong> your charger and cable can supply what your current workload draws, and System Information confirms a stable or climbing wattage. This includes lower-wattage chargers during idle or light use — no action needed.</p>
+                <p><strong>Borderline:</strong> your charger keeps up at idle and light use but not under the fast-charge threshold, or it's a multi-port charger sharing wattage with another device. You'll charge, just slower than the model is capable of.</p>
+                <p><strong>Not enough power:</strong> the negotiated wattage under sustained heavy load is well below what your Mac is drawing, and the battery holds steady or loses charge while plugged in. This is a workload problem, not necessarily a "wrong charger for this model" problem — the same charger may be perfectly fine for browsing and email.</p>
+
+                <h2>Charging wattage by MacBook model</h2>
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Model</th>
+                            <th>Included adapter</th>
+                            <th>Fast-charge adapter</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>MacBook Air 13"/15" (M4)</td>
+                            <td>30–35W</td>
+                            <td>Not fast-charge capable</td>
+                        </tr>
+                        <tr>
+                            <td>MacBook Air 13"/15" (M5)</td>
+                            <td>40W</td>
+                            <td>Not fast-charge capable</td>
+                        </tr>
+                        <tr>
+                            <td>MacBook Pro 14" (base chip)</td>
+                            <td>67–70W</td>
+                            <td>96W+ for fast charge</td>
+                        </tr>
+                        <tr>
+                            <td>MacBook Pro 14" (Pro/Max chip)</td>
+                            <td>96W</td>
+                            <td>140W for fast charge</td>
+                        </tr>
+                        <tr>
+                            <td>MacBook Pro 16"</td>
+                            <td>96–140W</td>
+                            <td>140W for fast charge</td>
+                        </tr>
+                    </tbody>
+                </table>
+                <p style="color:var(--text-muted);font-size:14px;">These are the adapters Apple includes for full-speed charging — not the minimum wattage needed to charge at all. Any compatible 20W+ USB-C charger will charge these models during normal, light use; you'll only notice the gap under sustained heavy load. Adapter wattage also varies by configuration and year — confirm your exact model under About This Mac before assuming a table row applies. Fast charging on Pro/Max models also requires a compatible USB-C to MagSafe 3 cable, not just a higher-wattage adapter.</p>
+                <p style="color:var(--text-muted);font-size:14px;">Don't see your model listed? This table covers the current lineup, not every Mac Apple has ever sold. Check the wattage printed on the power adapter that came with your Mac — that's your baseline — or use WattsConnected to see exactly what your Mac is negotiating regardless of model.</p>
+
+                <h2>The fastest way to check</h2>
+                <p>Manually working through this tree means opening System Information, checking a charger's printed wattage, and sometimes swapping cables to isolate the bottleneck. WattsConnected does steps 2–4 automatically: it shows the max wattage your charger has actually negotiated with your Mac right in the menu bar, flags when a cable is capping a charger that's capable of more, and warns you the moment a charger can't keep up with what your Mac is drawing.</p>
+                <p><a class="app-store-button app-store-button-compact" href="https://apps.apple.com/us/app/wattsconnected/id1639692859" target="_blank" rel="noopener">Download WattsConnected</a></p>
+
+                <h2>Frequently asked questions</h2>
+                <h3>Is my Mac getting enough power from my charger?</h3>
+                <p>Your Mac is getting enough power if the charger and cable can supply what your current workload needs and System Information &gt; Power shows a stable or climbing wattage. At idle or light use, that's often well below your model's included adapter wattage — the wattage table by model is Apple's included and fast-charge adapter, not a strict floor. If your Mac loses charge while under heavy use, the charger is undersized for that workload.</p>
+
+                <h3>What happens if my charger is underpowered for my Mac?</h3>
+                <p>An underpowered charger will still charge your Mac at idle or light use, but the battery percentage can hold steady or drop during heavy workloads like video export or compiling, because the Mac is drawing more power than the charger and cable can supply.</p>
+
+                <h3>Does a higher-wattage charger charge my Mac faster if my cable is low-rated?</h3>
+                <p>No. The cable caps the connection at its own rating regardless of the charger's output. A 140W charger paired with a 60W-rated cable will negotiate at 60W or lower, not 140W.</p>
+
+                <p>See also: <a href="why-is-my-mac-charging-slowly.html">Why Is My Mac Charging Slowly?</a> and <a href="usb-c-power-delivery-explained.html">USB-C Power Delivery Explained</a>.</p>
+
+                <p class="back-link"><a href="charging-101.html">← Back to Mac Charging 101</a></p>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container">
+            <p><a href="charging-101.html">Mac Charging 101</a> · <a href="charging-insights.html">Charging Insights</a> · <a href="privacy.html">Privacy Policy</a></p>
+            <p>© WattsConnected · Support: <a href="mailto:wattsconnectedhelp@outlook.com">wattsconnectedhelp@outlook.com</a></p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
